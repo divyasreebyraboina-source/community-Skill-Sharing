@@ -1,0 +1,212 @@
+.head {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    height: 100px;
+    padding: 0 30px;
+    background-color:rgb(202, 156, 99);
+    color: white;
+    box-sizing: border-box;
+    
+}
+#pic {
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+}
+
+#he {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#li {
+    display: flex;
+    gap: 20px;
+    
+}
+
+#li a {
+    color: white;
+    text-decoration: none;
+    font-size: larger;
+    
+}
+
+#li a:hover {
+    color: #f01010;
+}
+.search-container {
+  position: relative;
+  display: inline-block;
+}
+
+#search-box {
+  width: 200px;
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  outline: none;
+}
+
+#suggestions {
+  list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  border: 1px solid #333;
+  background-color: white;
+  z-index: 999;
+  padding: 0;
+  margin: 0;
+  display: none;
+  max-height: 150px;
+  overflow-y: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  color: black; 
+}
+
+#suggestions li {
+  padding: 8px;
+  cursor: pointer;
+  color: black; 
+}
+
+#suggestions li:hover {
+  background-color: #f0f0f0;
+}
+
+
+.page-content {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff8f1;
+  color: #4a2e10;
+  border: 1px solid #d2a368;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.page-content h2 {
+  color: #7a4e19;
+  margin-bottom: 20px;
+}
+
+.page-content ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 🔹 exactly 4 columns */
+  gap: 30px;  /* more space between cards */
+  padding: 40px;
+  justify-items: center; /* center items inside cells */
+}
+
+.role-card {
+  width: 220px;   /* make each card bigger */
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+}
+
+.role-card:hover {
+  background: #f3f3f3;
+  transform: scale(1.05);
+}
+
+.role-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal h2 {
+  margin-bottom: 10px;
+}
+
+/* Worker listing */
+.worker {
+  border-bottom: 1px solid #ccc;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.worker:hover {
+  background: #f3f3f3;
+}
+
+/* Buttons */
+.close-btn {
+  float: right;
+  cursor: pointer;
+  font-weight: bold;
+  color: red;
+}
+
+.booking-form {
+  margin-top: 15px;
+}
+
+.booking-form label {
+  display: block;
+  margin: 5px 0 2px;
+}
+
+.booking-form input, 
+.booking-form select {
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: green;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

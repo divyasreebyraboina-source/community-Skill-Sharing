@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Community Skill Sharing Network</title>
+  <link rel="stylesheet" href="home.css"/>
+</head>
+<body>
+  <header class="head">
+    <img src="image.png" alt="logo" id="pic" />
+    <h1 id="he">Find And Grab</h1>
+
+    <nav id="li">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="help.html">Help</a>
+      <div class="search-container">
+        <input type="text" id="search-box" placeholder="Search role..." autocomplete="off" />
+        <ul id="suggestions"></ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Role Grid -->
+  <section class="role-grid">
+    <a href="#" class="role-card" onclick="showDetails('Plumber')">
+      <img src="plumber.png" alt="Plumber" />
+      <p>Plumber</p>
+    </a>
+    <a href="#" class="role-card" onclick="showDetails('Electrician')">
+      <img src="elec.png" alt="Electrician" />
+      <p>Electrician</p>
+    </a>
+    <a href="#" class="role-card" onclick="showDetails('Tutor')">
+      <img src="tutor.png" alt="Tutor" />
+      <p>Tutor</p>
+    </a>
+    <a href="#" class="role-card" onclick="showDetails('Mechanic')">
+      <img src="mech.png" alt="Mechanic" />
+      <p>Mechanic</p>
+    </a>
+    <a href="#" class="role-card" onclick="showDetails('Painter')">
+      <img src="paint.png" alt="Painter" />
+      <p>Painter</p>
+    </a>
+    <a href="#" class="role-card" onclick="showDetails('Gardener')">
+      <img src="garden.png" alt="Gardener" />
+      <p>Gardener</p>
+    </a>
+    <a href="#" class="role-card" onclick="showDetails('Chef')">
+      <img src="chef.png" alt="Chef" />
+      <p>Chef</p>
+    </a>
+    <a href="#" class="role-card" onclick="showDetails('Caretaker')">
+      <img src="care.png" alt="Caretaker" />
+      <p>Caretaker</p>
+    </a>
+  </section>
+
+  <!-- Modal for worker details -->
+  <div class="modal" id="detailsModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">✖</span>
+      <h2 id="roleTitle"></h2>
+      <div id="workersList"></div>
+    </div>
+  </div>
+
+  <!-- Modal for booking -->
+  <div class="modal" id="bookingModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeBooking()">✖</span>
+      <h2 id="bookingTitle"></h2>
+      <p><strong>Hourly Rate:</strong> ₹<span id="workerRate"></span></p>
+      <div class="booking-form">
+        <label for="date">Select Date:</label>
+        <input type="date" id="date">
+
+        <label for="time">Select Time:</label>
+        <input type="time" id="time">
+
+        <label for="hours">Number of Hours:</label>
+        <input type="number" id="hours" min="1" value="1">
+
+        <button class="btn" onclick="confirmBooking()">Confirm Booking</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>
